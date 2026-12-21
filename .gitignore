@@ -1,0 +1,24 @@
+# 端末ごとの設定と署名用の鍵
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+local.properties
+keystore.properties
+*.keystore
+*.jks
+*.pem
+*.p12
+*.mobileprovision
+*.key
+# 配布用ファイルと一時ファイル
+*.apk
+*.aab
+*.ipa
+.DS_Store
+Thumbs.db
+# 手元だけで保管する企画資料
+Lumina-Brief.md
+Lumina-*.zip
+*.bundle
