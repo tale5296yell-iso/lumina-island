@@ -1,0 +1,17 @@
+# 開発の決まりと自動化
+AGENTS.md
+CLAUDE.md
+.github/*
+.claude/*
+# セーブ、ビルド、署名、配布
+*save/*
+*Save/*
+*Save*.cs
+*save*.gd
+*export_presets.cfg
+*AndroidManifest.xml
+*build.gradle*
+*ProjectSettings/*
+*project.godot
+*signing/*
+*release/*
