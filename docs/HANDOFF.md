@@ -9,7 +9,7 @@
 
 ## 開発の進め方
 
-開発の土台は [dev-kit の固定版](https://github.com/tale5296yell-iso/dev-kit/tree/3b9ce2b9a49e1ea5ab61105c037d3862f32db2a3) に合わせる。土台のマージと連携設定を確認した後、AGENTS.md と CLAUDE.md を読み、Claude が要件・計画を docs/plans/requirements.md に下書きする。設計だけの下書き PR で Codex が重点レビューし、本人が承認するまで実装しない。AI の往復は2回まで。マージは別途本人が判断する。
+導入時の土台は [dev-kit の固定版](https://github.com/tale5296yell-iso/dev-kit/tree/3b9ce2b9a49e1ea5ab61105c037d3862f32db2a3)。現在はこのリポジトリの最新の AGENTS.md を優先する。Claude は本人がその都度指定した作業だけを担当する。土台のマージと連携設定を確認した後、Codex が要件・計画を docs/plans/requirements.md に下書きする。設計だけの下書き PR で Codex が重点レビューし、本人が承認するまで実装しない。重点レビューは2回まで。マージは別途本人が判断する。
 
 ## 最初の設計で検討すること
 
